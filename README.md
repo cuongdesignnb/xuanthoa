@@ -34,7 +34,22 @@ Seed lại toàn bộ dữ liệu mẫu (xoá sạch DB):
 docker compose exec api node dist/db/seed/index.js
 ```
 
-## Bản online: Vercel + Supabase
+## Bản chính: server aaPanel — <https://tiengnhatxuanthoa.com>
+
+| Mục | Cấu hình |
+|---|---|
+| Thư mục | `/www/wwwroot/xuanthoa` (clone repo), `.env` chỉ root đọc (mật khẩu DB, `JWT_SECRET` sinh ngẫu nhiên) |
+| Docker | project `xuanthoa`; `docker-compose.override.yml` (chỉ có trên server) bỏ cổng DB và cho nginx container nghe `127.0.0.1:18080` |
+| aaPanel | Website `tiengnhatxuanthoa.com` + `www` → Reverse proxy `http://127.0.0.1:18080`, SSL Let's Encrypt, ép HTTPS |
+| Backup | `/root/xuanthoa-backup.sh` chạy 03:17 hằng ngày → `/www/backup/xuanthoa` (pg_dump + tệp upload, giữ 14 ngày) |
+
+Cập nhật code:
+
+```bash
+cd /www/wwwroot/xuanthoa && git pull && docker compose up -d --build
+```
+
+## Bản cũ: Vercel + Supabase
 
 | Thành phần | Địa chỉ / cấu hình |
 |---|---|
