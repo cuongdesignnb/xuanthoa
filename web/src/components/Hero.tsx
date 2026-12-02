@@ -7,6 +7,7 @@ import { ArrowRight, Check, ChevronRight, Mic, PhoneOff, Star, Video, Award, Rou
 import { avatar } from "./ui";
 import { num } from "@/lib/api";
 import { useHomeData } from "./home-data";
+import { teacherAvatar } from "./teachers/types";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -97,20 +98,21 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/80 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-brand-500"
           >
             <span className="size-1.5 animate-pulse rounded-full bg-brand-500" />
-            Học tiếng Nhật online
+            Tiếng Nhật cùng cô Xuân Thoa
           </motion.span>
 
           <motion.h1
             {...fadeUp(0.2)}
             className="mt-5 text-[2.2rem] font-extrabold leading-[1.15] tracking-tight sm:text-5xl lg:text-[3.1rem]"
           >
-            Học tiếng Nhật online <br className="hidden sm:block" />
-            bài bản, <span className="brush-underline relative z-0">dễ hiểu</span>, có lộ trình rõ ràng
+            Học tiếng Nhật bài bản, <span className="brush-underline relative z-0">dễ hiểu</span>{" "}
+            <br className="hidden sm:block" />
+            cùng cô Xuân Thoa
           </motion.h1>
 
           <motion.p {...fadeUp(0.32)} className="mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            Chương trình được thiết kế dành riêng cho người Việt, giúp bạn nắm vững nền tảng, tự tin giao tiếp và
-            chinh phục các kỳ thi JLPT.
+            Mọi khóa học đều do cô Thoa trực tiếp biên soạn và giảng dạy — dành riêng cho người Việt, giúp bạn nắm
+            vững nền tảng, tự tin giao tiếp và chinh phục các kỳ thi JLPT.
           </motion.p>
 
           <motion.div {...fadeUp(0.44)} className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -126,10 +128,10 @@ export default function Hero() {
             <motion.a
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.97 }}
-              href="#khoa-hoc"
+              href="/gioi-thieu"
               className="inline-flex items-center justify-center rounded-xl border-2 border-brand-300 bg-white px-6 py-3 font-semibold text-brand-500 transition-colors hover:bg-brand-50"
             >
-              Làm bài kiểm tra đầu vào
+              Tìm hiểu về cô Thoa
             </motion.a>
           </motion.div>
 
@@ -151,7 +153,7 @@ export default function Hero() {
               <b>{home ? `${home.stats.avgRating.toLocaleString("vi-VN")}/5` : "…"}</b> đánh giá
             </li>
             <li className="flex items-center gap-1.5">
-              <Award className="size-4 text-brand-500" /> Giảng viên chất lượng
+              <Award className="size-4 text-brand-500" /> Cô trực tiếp giảng dạy
             </li>
             <li className="flex items-center gap-1.5">
               <Route className="size-4 text-brand-500" /> Lộ trình rõ ràng
@@ -184,9 +186,13 @@ export default function Hero() {
                 </span>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={avatar("Ayaka", "transparent")}
-                  alt="Giáo viên đang dạy trực tuyến"
-                  className="absolute bottom-0 left-1/2 h-[92%] -translate-x-1/2"
+                  src={home?.instructor ? teacherAvatar(home.instructor) : avatar("Yuki", "transparent")}
+                  alt={home?.instructor?.name ?? "Cô Xuân Thoa"}
+                  className={
+                    home?.instructor?.avatarUrl
+                      ? "absolute inset-0 size-full object-cover"
+                      : "absolute bottom-0 left-1/2 h-[92%] -translate-x-1/2"
+                  }
                 />
                 <div className="absolute left-3 top-3 flex items-center gap-1.5 rounded-full bg-ink/70 px-2 py-0.5 text-[10px] font-medium text-white">
                   <span className="size-1.5 animate-pulse rounded-full bg-red-400" /> LIVE · 24:15

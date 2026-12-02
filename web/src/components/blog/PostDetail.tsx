@@ -32,7 +32,7 @@ export default function PostDetail({ slug }: { slug: string }) {
   const { data: post, error, loading, reload } = useApi<Post>(`/public/posts/${encodeURIComponent(slug)}`, { dedupeMs: 60_000 });
 
   useEffect(() => {
-    if (post) document.title = `${post.title} | Blog Nihongo+`;
+    if (post) document.title = `${post.title} | Blog cô Xuân Thoa`;
   }, [post]);
 
   if (loading) return <DetailSkeleton />;
@@ -152,10 +152,10 @@ export default function PostDetail({ slug }: { slug: string }) {
                 </div>
                 {post.author.bio && <p className="mt-3 text-[12.5px] leading-relaxed text-muted">{post.author.bio}</p>}
                 <Link
-                  href="/giao-vien"
+                  href="/gioi-thieu"
                   className="group mt-4 flex h-9 items-center justify-center gap-1.5 rounded-lg border border-brand-300 text-xs font-semibold text-brand-500 transition-colors hover:bg-brand-50"
                 >
-                  Xem đội ngũ giáo viên <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-1" />
+                  Tìm hiểu về cô Thoa <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
             </Reveal>

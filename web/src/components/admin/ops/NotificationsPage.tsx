@@ -390,7 +390,7 @@ function PreviewCard({ title, body, link }: { title: string; body: string; link:
           </span>
           <div className="min-w-0">
             <p className="text-sm font-bold">{title || "Tiêu đề thông báo"}</p>
-            <p className="text-[11px] text-muted">Nihongo+ · vừa xong</p>
+            <p className="text-[11px] text-muted">Xuân Thoa · vừa xong</p>
           </div>
         </div>
         <div className="prose prose-sm mt-3 max-w-none text-sm" dangerouslySetInnerHTML={{ __html: body || "<p>Nội dung thông báo…</p>" }} />

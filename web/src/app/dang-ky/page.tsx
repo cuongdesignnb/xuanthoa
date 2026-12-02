@@ -4,8 +4,8 @@ import { PageShell } from "@/components/site";
 import AuthForm from "@/components/auth/AuthForm";
 
 export const metadata: Metadata = {
-  title: "Đăng ký | Nihongo+",
-  description: "Tạo tài khoản Nihongo+ miễn phí: lộ trình cá nhân, bài tập và theo dõi tiến độ.",
+  title: "Đăng ký | Tiếng Nhật Xuân Thoa",
+  description: "Tạo tài khoản miễn phí để học cùng cô Xuân Thoa: lộ trình cá nhân, bài tập và theo dõi tiến độ.",
 };
 
 export default function Page() {

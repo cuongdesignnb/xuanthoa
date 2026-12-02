@@ -46,7 +46,7 @@ export const ADMIN_NAV: NavItem[] = [
       { label: "Lượt làm bài", href: "/admin/hoc-vien/luot-lam-bai" },
     ],
   },
-  { label: "Giáo viên", href: "/admin/giao-vien", icon: UserRound, perm: "teachers.read" },
+  { label: "Hồ sơ giảng viên", href: "/admin/giao-vien", icon: UserRound, perm: "teachers.read" },
   {
     label: "Khóa học",
     href: "/admin/khoa-hoc",

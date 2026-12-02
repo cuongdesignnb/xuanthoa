@@ -8,10 +8,20 @@ import { Logo, Reveal } from "./ui";
 import { Petals } from "./Hero";
 
 const COLS = [
-  { t: "Về chúng tôi", l: ["Giới thiệu", "Đội ngũ giáo viên", "Cơ hội nghề nghiệp", "Liên hệ"] },
+  { t: "Cô Xuân Thoa", l: ["Giới thiệu", "Khóa học của cô", "Học thử miễn phí", "Liên hệ"] },
   { t: "Hỗ trợ", l: ["Điều khoản sử dụng", "Chính sách bảo mật", "Câu hỏi thường gặp", "Hướng dẫn thanh toán"] },
-  { t: "Tài nguyên", l: ["Tài liệu miễn phí", "Blog tiếng Nhật", "Đề thi JLPT", "Từ điển Kanji"] },
+  { t: "Tài nguyên", l: ["Tài liệu miễn phí", "Blog tiếng Nhật", "Đề thi JLPT", "Bài tập theo chủ đề"] },
 ];
+
+const LINK: Record<string, string> = {
+  "Giới thiệu": "/gioi-thieu",
+  "Khóa học của cô": "/khoa-hoc",
+  "Học thử miễn phí": "/hoc-thu",
+  "Tài liệu miễn phí": "/blog",
+  "Blog tiếng Nhật": "/blog",
+  "Đề thi JLPT": "/bai-tap",
+  "Bài tập theo chủ đề": "/bai-tap",
+};
 
 const SOCIAL = [
   { n: "Facebook", p: "M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z" },
@@ -52,7 +62,7 @@ export default function Footer() {
             </motion.span>
             <div className="relative flex flex-col items-start justify-between gap-6 md:flex-row md:items-center md:pl-40">
               <div>
-                <h2 className="text-2xl font-extrabold sm:text-3xl">Sẵn sàng chinh phục tiếng Nhật cùng Nihongo+?</h2>
+                <h2 className="text-2xl font-extrabold sm:text-3xl">Sẵn sàng chinh phục tiếng Nhật cùng cô Xuân Thoa?</h2>
                 <p className="mt-2 text-sm text-white/85">
                   Hãy bắt đầu hành trình học tập hiệu quả, bài bản và đầy cảm hứng ngay hôm nay!
                 </p>
@@ -85,7 +95,7 @@ export default function Footer() {
               <ul className="mt-3 space-y-2">
                 {c.l.map((l) => (
                   <li key={l}>
-                    <a href="#" className="text-sm text-muted transition hover:text-brand-500">
+                    <a href={LINK[l] ?? "#"} className="text-sm text-muted transition hover:text-brand-500">
                       {l}
                     </a>
                   </li>
@@ -114,7 +124,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="mt-10 border-t border-ink/5 py-6 text-center text-xs text-muted">
-          © 2026 Nihongo+. Tất cả quyền được bảo lưu.
+          © 2026 Xuân Thoa. Tất cả quyền được bảo lưu.
         </p>
       </div>
     </footer>

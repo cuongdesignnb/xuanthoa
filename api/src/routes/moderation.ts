@@ -77,7 +77,7 @@ export default async function moderationRoutes(app: FastifyInstance) {
       req.body,
     );
     const [me] = await db.select({ name: users.name, level: users.level }).from(users).where(eq(users.id, u.id));
-    let role = me?.level ? `Học viên trình độ ${me.level}` : "Học viên Nihongo+";
+    let role = me?.level ? `Học viên trình độ ${me.level}` : "Học viên của cô Thoa";
     if (d.courseId) {
       const [c] = await db.select({ title: courses.title, teacherId: courses.teacherId }).from(courses).where(eq(courses.id, d.courseId));
       if (!c) throw badRequest("Khóa học không tồn tại");
@@ -112,7 +112,7 @@ export default async function moderationRoutes(app: FastifyInstance) {
       }
     }
     const [row] = await db.insert(reports).values({ userId: u.id, targetType: d.targetType, targetId: d.targetId ?? null, targetTitle: title, content: d.content }).returning();
-    return reply.code(201).send({ id: row.id, message: "Đã gửi báo lỗi. Cảm ơn bạn đã giúp Nihongo+ tốt hơn!" });
+    return reply.code(201).send({ id: row.id, message: "Đã gửi báo lỗi. Cảm ơn bạn đã giúp website tốt hơn!" });
   });
 
   /* ----------------------------- Admin ----------------------------- */

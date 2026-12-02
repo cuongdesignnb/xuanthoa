@@ -63,7 +63,7 @@ const BENEFITS = [
   { t: "Học trọn đời", d: "Truy cập vĩnh viễn", icon: InfinityIcon },
   { t: "Học mọi lúc mọi nơi", d: "Trên web và ứng dụng", icon: Laptop },
   { t: "Tài liệu đầy đủ", d: "PDF, bài tập, flashcard", icon: FileText },
-  { t: "Hỗ trợ giải đáp", d: "Cùng giáo viên và cộng đồng", icon: Users },
+  { t: "Hỗ trợ giải đáp", d: "Cô Thoa trực tiếp giải đáp", icon: Users },
 ];
 
 function kindsOf(l: LessonRowData): Kind[] {
@@ -325,13 +325,13 @@ function Hero({ c }: { c: CourseDetailData }) {
                   ))}
                 </div>
                 {t && (
-                  <Link href={`/giao-vien?gv=${t.slug}`} className="mt-5 flex items-center gap-3">
+                  <Link href="/gioi-thieu" className="mt-5 flex items-center gap-3">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={teacherAvatar(t, avatar)} alt={t.name} className="size-14 rounded-full border-2 border-white shadow" />
                     <div className="min-w-0">
                       <p className="flex flex-wrap items-center gap-2 text-sm font-bold">
                         {t.name}
-                        <span className="rounded bg-brand-100 px-1.5 py-0.5 text-[10px] font-semibold text-brand-600">Giáo viên chính</span>
+                        <span className="rounded bg-brand-100 px-1.5 py-0.5 text-[10px] font-semibold text-brand-600">Giảng viên</span>
                       </p>
                       <p className="text-[11px] text-muted">{t.yearsExp}+ năm kinh nghiệm giảng dạy tiếng Nhật</p>
                       {t.skills.length > 0 && <p className="text-[11px] text-muted">Chuyên {t.skills.slice(0, 3).join(", ")}</p>}
@@ -639,7 +639,7 @@ function Materials({ c }: { c: CourseDetailData }) {
       {!total && (
         <div className="mt-4 rounded-xl border border-dashed border-ink/10 bg-white/60 p-6 text-center text-sm text-muted">
           <FileText className="mx-auto mb-2 size-6 text-brand-300" />
-          Tài liệu sẽ được giáo viên cập nhật trong quá trình học.
+          Tài liệu sẽ được cô Thoa cập nhật trong quá trình học.
         </div>
       )}
 

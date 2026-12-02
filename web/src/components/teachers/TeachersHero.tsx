@@ -47,7 +47,7 @@ export function TeachersHeroContent() {
       >
         Đội ngũ giáo viên
         <br />
-        Nihongo<span className="text-brand-500">+</span>
+        Xuân <span className="text-brand-500">Thoa</span>
       </motion.h1>
       <motion.p {...fadeUp(0.16)} className="mt-4 max-w-md text-[15px] leading-relaxed text-ink/75">
         Những người đồng hành tận tâm, giàu kinh nghiệm và yêu thích tiếng Nhật, giúp bạn chinh phục mục tiêu của mình.

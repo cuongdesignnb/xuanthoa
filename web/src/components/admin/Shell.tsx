@@ -141,7 +141,7 @@ function Sidebar({ can, path }: { can: (p: string) => boolean; path: string }) {
         </svg>
         <span className="min-w-0 leading-tight">
           <span className="flex items-center gap-1.5 text-lg font-extrabold">
-            Nihongo<span className="-ml-1.5 text-brand-500">+</span>
+            Xuân <span className="text-brand-500">Thoa</span>
             <Badge tone="pink" className="!px-1.5 !text-[10px]">
               Admin
             </Badge>
@@ -326,7 +326,7 @@ function AdminFooter() {
   return (
     <footer className="border-t border-ink/[.06] px-4 py-3 text-[11px] text-muted sm:px-6">
       <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2">
-        <span>© {new Date().getFullYear()} Nihongo+. Hệ quản trị nội bộ. Phiên bản v{site?.version ?? "2.5.0"}</span>
+        <span>© {new Date().getFullYear()} Xuân Thoa. Hệ quản trị nội bộ. Phiên bản v{site?.version ?? "2.5.0"}</span>
         <span className="flex flex-wrap gap-4">
           <span className="flex items-center gap-1.5">
             <span className="size-1.5 rounded-full bg-emerald-500" /> Hệ thống hoạt động bình thường

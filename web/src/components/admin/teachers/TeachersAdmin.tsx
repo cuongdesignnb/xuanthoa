@@ -552,7 +552,7 @@ function TeacherDrawer({ open, item, canWrite, onClose, onSaved }: { open: boole
                 <Input value={v.slug} onChange={f.input("slug")} placeholder="mai" />
               </Field>
               <Field label="Chức danh">
-                <Input value={v.title} onChange={f.input("title")} placeholder="Giáo viên cao cấp tại Nihongo+" />
+                <Input value={v.title} onChange={f.input("title")} placeholder="Giảng viên tiếng Nhật · Người sáng lập" />
               </Field>
             </div>
             {!v.avatarUrl && (

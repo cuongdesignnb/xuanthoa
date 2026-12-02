@@ -22,7 +22,7 @@ const jp = Noto_Serif_JP({
 });
 
 export const metadata: Metadata = {
-  title: "Nihongo+ | Học tiếng Nhật online bài bản, có lộ trình rõ ràng",
+  title: "Tiếng Nhật Xuân Thoa | Học tiếng Nhật online bài bản, có lộ trình rõ ràng",
   description:
     "Chương trình học tiếng Nhật online dành riêng cho người Việt: lộ trình N5 – N1, bài tập theo chủ đề, giáo viên tận tâm.",
 };

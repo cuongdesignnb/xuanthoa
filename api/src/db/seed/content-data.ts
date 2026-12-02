@@ -28,7 +28,7 @@ export const SEED_POSTS: SeedPost[] = [
     category: "ngu-phap",
     title: "10 cấu trúc ngữ pháp N3 quan trọng phải nắm vững",
     excerpt: "Tổng hợp các cấu trúc ngữ pháp thường gặp trong đề thi JLPT N3 kèm ví dụ dễ hiểu và bài tập vận dụng.",
-    author: "mai",
+    author: "xuan-thoa",
     cover: "grammar",
     daysAgo: 4,
     views: 18420,
@@ -55,14 +55,14 @@ ${ex(`${r("音楽", "おんがく")}を${r("聞", "き")}きながら、${r("走
 <li><strong>～はずだ</strong>: chắc chắn là (suy luận có căn cứ).</li>
 </ul>
 <h2>Mẹo ôn tập</h2>
-<p>Đừng chỉ học thuộc nghĩa. Với mỗi mẫu, hãy tự đặt ba câu về chính cuộc sống của bạn và đọc to lên. Sau một tuần, quay lại làm bài tập trắc nghiệm trong mục <em>Bài tập</em> của Nihongo+ để kiểm tra xem mình còn nhầm lẫn ở đâu. Đặc biệt chú ý cặp ～ように / ～ために vì đây là "bẫy" quen thuộc của đề thi.</p>`,
+<p>Đừng chỉ học thuộc nghĩa. Với mỗi mẫu, hãy tự đặt ba câu về chính cuộc sống của bạn và đọc to lên. Sau một tuần, quay lại làm bài tập trắc nghiệm trong mục <em>Bài tập</em> của website của cô Thoa để kiểm tra xem mình còn nhầm lẫn ở đâu. Đặc biệt chú ý cặp ～ように / ～ために vì đây là "bẫy" quen thuộc của đề thi.</p>`,
   },
   {
     slug: "cach-hoc-kanji-hieu-qua-cho-nguoi-moi",
     category: "kanji",
     title: "Cách học Kanji hiệu quả cho người mới bắt đầu",
     excerpt: "Chia sẻ phương pháp học Kanji theo bộ thủ, mẹo ghi nhớ và tài liệu miễn phí giúp bạn học nhanh và nhớ lâu hơn.",
-    author: "minh",
+    author: "xuan-thoa",
     cover: "kanji",
     daysAgo: 8,
     views: 98000,
@@ -79,7 +79,7 @@ ${ex(`${r("音楽", "おんがく")}を${r("聞", "き")}きながら、${r("走
 <h2>2. Gắn với âm Hán Việt</h2>
 <p>Chữ ${r("学", "がく")} đọc Hán Việt là "học", ${r("生", "せい")} là "sinh" → ${r("学生", "がくせい")} là "học sinh". Khi gặp từ ghép mới, hãy thử đoán nghĩa bằng âm Hán Việt trước khi tra từ điển. Cách này giúp bạn đoán đúng nghĩa của rất nhiều từ ở trình độ N3 – N2.</p>
 <h2>3. Ôn tập ngắt quãng (Spaced Repetition)</h2>
-<p>Não bộ quên rất nhanh sau 24 giờ. Hãy ôn lại chữ vừa học sau 1 ngày, 3 ngày, 7 ngày và 14 ngày. Tính năng Flashcard trong Nihongo+ tự động nhắc bạn đúng thời điểm, nên bạn chỉ cần dành 10–15 phút mỗi ngày.</p>
+<p>Não bộ quên rất nhanh sau 24 giờ. Hãy ôn lại chữ vừa học sau 1 ngày, 3 ngày, 7 ngày và 14 ngày. Tính năng Flashcard trong website của cô Thoa tự động nhắc bạn đúng thời điểm, nên bạn chỉ cần dành 10–15 phút mỗi ngày.</p>
 ${ex(`${r("毎日", "まいにち")}${r("少", "すこ")}しずつ${r("漢字", "かんじ")}を${r("覚", "おぼ")}えましょう。`, "Mỗi ngày hãy nhớ một ít Kanji nhé.")}
 <h2>4. Viết tay, nhưng có chọn lọc</h2>
 <p>Viết giúp ghi nhớ hình dạng, nhưng đừng chép một chữ 50 lần. Hãy viết mỗi chữ 3–5 lần theo đúng thứ tự nét, sau đó viết cả từ ghép và một câu ví dụ ngắn. Thời gian tiết kiệm được hãy dành để đọc – đó mới là kỹ năng đề thi kiểm tra nhiều nhất.</p>
@@ -91,7 +91,7 @@ ${ex(`${r("毎日", "まいにち")}${r("少", "すこ")}しずつ${r("漢字", 
     category: "jlpt",
     title: "Kinh nghiệm thi JLPT: Lộ trình và chiến lược đạt điểm cao",
     excerpt: "Tổng hợp kinh nghiệm thực tế từ các học viên đã đỗ JLPT, cùng những lưu ý quan trọng về thời gian, tài liệu và cách ôn tập.",
-    author: "ha",
+    author: "xuan-thoa",
     cover: "jlpt",
     daysAgo: 11,
     views: 24310,
@@ -114,14 +114,14 @@ ${ex(`${r("最後", "さいご")}まで${r("諦", "あきら")}めないでく�
 <li>Ôn nhẹ các mẫu ngữ pháp hay nhầm, không học kiến thức mới.</li>
 <li>Ngủ đủ giấc – tai nghe sẽ "nhạy" hơn rất nhiều vào buổi sáng.</li>
 </ul>
-<p>Chúc bạn tự tin bước vào phòng thi. Đừng quên thử sức với bộ đề JLPT trên Nihongo+ để làm quen với áp lực thời gian nhé!</p>`,
+<p>Chúc bạn tự tin bước vào phòng thi. Đừng quên thử sức với bộ đề JLPT trên website của cô Thoa để làm quen với áp lực thời gian nhé!</p>`,
   },
   {
     slug: "10-net-dac-trung-van-hoa-nhat-ban",
     category: "van-hoa",
     title: "10 nét đặc trưng trong văn hóa Nhật Bản",
     excerpt: "Khám phá những nét văn hóa độc đáo của Nhật Bản – từ lễ hội, ẩm thực đến phong tục giao tiếp hằng ngày.",
-    author: "quan",
+    author: "xuan-thoa",
     cover: "culture",
     daysAgo: 15,
     views: 31250,
@@ -145,14 +145,14 @@ ${ex("いただきます。／ごちそうさまでした。", "Tôi xin phép �
 <li><strong>Giữ yên lặng nơi công cộng</strong>, đặc biệt trên tàu điện.</li>
 <li><strong>Văn hóa tặng quà ${r("お土産", "おみやげ")}</strong> sau mỗi chuyến đi.</li>
 </ul>
-<p>Mỗi nét văn hóa đều gắn với những từ vựng và cách nói riêng. Khóa Giao tiếp tại Nihongo+ lồng ghép các tình huống này để bạn vừa học tiếng vừa hiểu người.</p>`,
+<p>Mỗi nét văn hóa đều gắn với những từ vựng và cách nói riêng. Khóa Giao tiếp tại website của cô Thoa lồng ghép các tình huống này để bạn vừa học tiếng vừa hiểu người.</p>`,
   },
   {
     slug: "5-phuong-phap-hoc-tieng-nhat-tai-nha",
     category: "meo",
     title: "5 phương pháp học tiếng Nhật tại nhà dành cho người bận rộn",
     excerpt: "Dù không có nhiều thời gian, bạn vẫn có thể tiến bộ nếu áp dụng đúng phương pháp. Cùng khám phá 5 cách học hiệu quả ngay nhé!",
-    author: "mai",
+    author: "xuan-thoa",
     cover: "tips",
     daysAgo: 19,
     views: 15870,
@@ -176,7 +176,7 @@ ${ex(`${r("継続", "けいぞく")}は${r("力", "ちから")}なり。`, "Kiê
     category: "du-hoc",
     title: "Du học Nhật Bản: Điều kiện, chi phí và cơ hội việc làm",
     excerpt: "Tổng quan về các chương trình du học, chi phí, học bổng và triển vọng nghề nghiệp sau khi tốt nghiệp tại Nhật Bản.",
-    author: "hoang-anh",
+    author: "xuan-thoa",
     cover: "study",
     daysAgo: 23,
     views: 27640,
@@ -205,7 +205,7 @@ ${ex(`${r("夢", "ゆめ")}に${r("向", "む")}かって${r("一歩", "いっ�
     category: "ngu-phap",
     title: "Tổng hợp ngữ pháp N5 – N4 kèm ví dụ dễ hiểu",
     excerpt: "Hệ thống toàn bộ mẫu câu N5 – N4 theo chủ đề, có ví dụ minh họa và mẹo phân biệt các cấu trúc dễ nhầm lẫn.",
-    author: "ha",
+    author: "xuan-thoa",
     cover: "grammar",
     daysAgo: 27,
     views: 76000,
@@ -228,14 +228,14 @@ ${ex(`ここで${r("写真", "しゃしん")}を${r("撮", "と")}ってもい�
 ${ex(`${r("駅", "えき")}に${r("着", "つ")}いたら、${r("電話", "でんわ")}してください。`, "Khi đến ga thì hãy gọi điện cho tôi nhé.")}
 <h2>Nhóm 5: Kính ngữ cơ bản</h2>
 <p>Ở N4, bạn sẽ làm quen với tôn kính ngữ (いらっしゃる, おっしゃる) và khiêm nhường ngữ (まいる, もうす). Chỉ cần nhận diện được trong bài đọc là đủ cho kỳ thi.</p>
-<p>Hãy kết hợp bài viết này với khóa <em>Ngữ pháp N4</em> trên Nihongo+ – mỗi mẫu câu đều có video giải thích và bài tập tương tác đi kèm.</p>`,
+<p>Hãy kết hợp bài viết này với khóa <em>Ngữ pháp N4</em> trên website của cô Thoa – mỗi mẫu câu đều có video giải thích và bài tập tương tác đi kèm.</p>`,
   },
   {
     slug: "nen-hoc-hiragana-hay-katakana-truoc",
     category: "meo",
     title: "Nên học Hiragana hay Katakana trước? Lộ trình 2 tuần",
     excerpt: "Lộ trình 14 ngày nắm chắc bảng chữ cái tiếng Nhật, kèm flashcard và bài tập viết tay miễn phí cho người mới.",
-    author: "minh",
+    author: "xuan-thoa",
     cover: "kana",
     daysAgo: 31,
     views: 22980,
@@ -266,13 +266,13 @@ ${ex("コーヒー・テレビ・パソコン・ベトナム", "Cà phê · Ti v
     category: "jlpt",
     title: "Lộ trình học tiếng Nhật từ N5 đến N1 cho người mới bắt đầu",
     excerpt: "Bản đồ học tập chi tiết theo từng cấp độ JLPT: thời gian cần thiết, kỹ năng trọng tâm và tài liệu nên dùng.",
-    author: "quan",
+    author: "xuan-thoa",
     cover: "fuji",
     daysAgo: 35,
     views: 125000,
     featured: true,
     content: `
-<p>Một lộ trình rõ ràng giúp bạn biết mình đang ở đâu, cần làm gì tiếp theo và mất bao lâu để đạt mục tiêu. Dưới đây là bản đồ học tập mà đội ngũ giáo viên Nihongo+ đã xây dựng dựa trên kinh nghiệm hướng dẫn hàng chục nghìn học viên.</p>
+<p>Một lộ trình rõ ràng giúp bạn biết mình đang ở đâu, cần làm gì tiếp theo và mất bao lâu để đạt mục tiêu. Dưới đây là bản đồ học tập mà đội ngũ cô Xuân Thoa đã xây dựng dựa trên kinh nghiệm hướng dẫn hàng chục nghìn học viên.</p>
 <h2>N5 – Làm quen (khoảng 3 tháng)</h2>
 <p>Bảng chữ cái, ~800 từ vựng, ~100 Kanji, ngữ pháp cơ bản. Mục tiêu: tự giới thiệu, hỏi đường, mua sắm.</p>
 ${ex(`はじめまして。${r("私", "わたし")}はミンです。どうぞよろしくお${r("願", "ねが")}いします。`, "Rất vui được gặp bạn. Tôi là Minh. Rất mong được giúp đỡ.")}
@@ -290,14 +290,14 @@ ${ex(`はじめまして。${r("私", "わたし")}はミンです。どうぞ�
 <li><strong>Cân bằng 4 kỹ năng</strong>: đừng chỉ học để thi.</li>
 <li><strong>Kiểm tra định kỳ</strong>: làm bài kiểm tra đầu vào để biết điểm xuất phát, sau đó thi thử mỗi tháng.</li>
 </ol>
-<p>Hãy bắt đầu với bài kiểm tra đầu vào miễn phí trên Nihongo+ để nhận lộ trình cá nhân hóa phù hợp với mục tiêu của bạn.</p>`,
+<p>Hãy bắt đầu với bài kiểm tra đầu vào miễn phí trên website của cô Thoa để nhận lộ trình cá nhân hóa phù hợp với mục tiêu của bạn.</p>`,
   },
   {
     slug: "phan-biet-wa-va-ga",
     category: "ngu-phap",
     title: "Phân biệt trợ từ は và が – nỗi băn khoăn muôn thuở",
     excerpt: "Khi nào dùng は, khi nào dùng が? Bài viết giải thích bằng ví dụ gần gũi giúp bạn không còn nhầm lẫn hai trợ từ quan trọng nhất.",
-    author: "linh",
+    author: "xuan-thoa",
     cover: "grammar",
     daysAgo: 39,
     views: 13560,
@@ -318,14 +318,14 @@ ${ex(`だれが${r("来", "き")}ましたか。— ${r("田中", "たなか")}�
 </ul>
 <h2>は dùng để so sánh, đối lập</h2>
 ${ex(`${r("肉", "にく")}は${r("食", "た")}べますが、${r("魚", "さかな")}は${r("食", "た")}べません。`, "Thịt thì tôi ăn, nhưng cá thì không.")}
-<p>Mẹo nhỏ: hãy tự hỏi "người nghe đã biết chủ ngữ này chưa?". Nếu đã biết → は; nếu là thông tin mới cần nhấn mạnh → が. Luyện thêm với bộ bài tập Trợ từ N5 trên Nihongo+ nhé!</p>`,
+<p>Mẹo nhỏ: hãy tự hỏi "người nghe đã biết chủ ngữ này chưa?". Nếu đã biết → は; nếu là thông tin mới cần nhấn mạnh → が. Luyện thêm với bộ bài tập Trợ từ N5 trên website của cô Thoa nhé!</p>`,
   },
   {
     slug: "50-kanji-n5-thong-dung-nhat",
     category: "kanji",
     title: "50 chữ Kanji N5 thông dụng nhất kèm cách nhớ",
     excerpt: "Danh sách 50 chữ Kanji xuất hiện nhiều nhất trong đề N5 được nhóm theo chủ đề, kèm âm Hán Việt và mẹo liên tưởng.",
-    author: "yamamoto",
+    author: "xuan-thoa",
     cover: "kanji",
     daysAgo: 44,
     views: 19840,
@@ -354,7 +354,7 @@ ${ex(`${r("山田", "やまだ")}さんは${r("毎朝", "まいあさ")}${r("川
     category: "van-hoa",
     title: "Keigo – kính ngữ cơ bản nơi công sở Nhật",
     excerpt: "Những câu kính ngữ thiết yếu khi đi làm tại công ty Nhật: chào hỏi, nghe điện thoại, báo cáo với cấp trên.",
-    author: "suzuki",
+    author: "xuan-thoa",
     cover: "culture",
     daysAgo: 49,
     views: 11230,
@@ -371,18 +371,18 @@ ${ex("おはようございます。", "Chào buổi sáng (nói với mọi ng�
 ${ex(`お${r("疲", "つか")}れ${r("様", "さま")}です。`, "Anh/chị đã vất vả rồi (chào hỏi đồng nghiệp trong ngày).")}
 ${ex(`お${r("先", "さき")}に${r("失礼", "しつれい")}します。`, "Tôi xin phép về trước.")}
 <h2>Nghe điện thoại</h2>
-${ex(`はい、Nihongo+でございます。${r("少々", "しょうしょう")}お${r("待", "ま")}ちください。`, "Vâng, Nihongo+ xin nghe. Xin vui lòng chờ một chút.")}
+${ex(`はい、ニホンゴ・スクールでございます。${r("少々", "しょうしょう")}お${r("待", "ま")}ちください。`, "Vâng, trường Nihongo xin nghe. Xin vui lòng chờ một chút.")}
 <h2>Báo cáo – liên lạc – thảo luận (${r("報連相", "ほうれんそう")})</h2>
 <p>Người Nhật rất coi trọng nguyên tắc Hō-Ren-Sō: luôn báo cáo tiến độ, liên lạc khi có thay đổi và thảo luận trước khi tự quyết định. Một câu mở đầu thường dùng:</p>
 ${ex(`${r("今", "いま")}、よろしいでしょうか。ご${r("報告", "ほうこく")}したいことがございます。`, "Bây giờ anh có tiện không ạ? Tôi có việc muốn báo cáo.")}
-<p>Khóa <em>Tiếng Nhật thương mại</em> trên Nihongo+ có hơn 40 tình huống công sở thực tế để bạn luyện phản xạ kính ngữ.</p>`,
+<p>Khóa <em>Tiếng Nhật thương mại</em> trên website của cô Thoa có hơn 40 tình huống công sở thực tế để bạn luyện phản xạ kính ngữ.</p>`,
   },
   {
     slug: "chien-thuat-nghe-hieu-jlpt-n2",
     category: "jlpt",
     title: "Chiến thuật làm phần Nghe hiểu JLPT N2",
     excerpt: "Phân tích 5 dạng bài nghe trong đề N2 và chiến thuật xử lý từng dạng giúp bạn vượt qua điểm liệt dễ dàng.",
-    author: "quan",
+    author: "xuan-thoa",
     cover: "jlpt",
     daysAgo: 54,
     views: 14720,
@@ -400,14 +400,14 @@ ${ex(`このレポート、${r("明日", "あした")}までにお${r("願", "�
 <h2>Dạng 5: ${r("統合理解", "とうごうりかい")} – Hiểu tổng hợp</h2>
 <p>Đoạn hội thoại dài với nhiều thông tin so sánh. Hãy kẻ bảng nhỏ ghi lại đặc điểm từng lựa chọn khi nghe.</p>
 <h2>Luyện tập mỗi ngày</h2>
-<p>Nghe 20 phút tin tức NHK Easy, sau đó shadowing 10 phút. Kết hợp làm đề nghe trên Nihongo+ với chế độ "không tua lại" để tạo áp lực như phòng thi.</p>`,
+<p>Nghe 20 phút tin tức NHK Easy, sau đó shadowing 10 phút. Kết hợp làm đề nghe trên website của cô Thoa với chế độ "không tua lại" để tạo áp lực như phòng thi.</p>`,
   },
   {
     slug: "hoc-bong-du-hoc-nhat-ban-2026",
     category: "du-hoc",
     title: "Các học bổng du học Nhật Bản đáng chú ý năm 2026",
     excerpt: "Tổng hợp học bổng chính phủ MEXT, học bổng JASSO và học bổng doanh nghiệp, kèm điều kiện và thời gian nộp hồ sơ.",
-    author: "tanaka",
+    author: "xuan-thoa",
     cover: "study",
     daysAgo: 60,
     views: 9870,
@@ -432,14 +432,14 @@ ${ex(`チャンスは${r("準備", "じゅんび")}した${r("人", "ひと")}�
     category: "meo",
     title: "Shadowing – bí quyết luyện phát âm và phản xạ tiếng Nhật",
     excerpt: "Hướng dẫn từng bước phương pháp shadowing: chọn tài liệu, cách luyện và những lỗi thường gặp khi mới bắt đầu.",
-    author: "duc",
+    author: "xuan-thoa",
     cover: "tips",
     daysAgo: 66,
     views: 12410,
     content: `
 <p>Shadowing (nói đuổi) là phương pháp lặp lại lời người bản xứ gần như cùng lúc, giống như một "cái bóng". Đây là kỹ thuật được các phiên dịch viên chuyên nghiệp sử dụng để rèn tai nghe và khả năng nói trôi chảy.</p>
 <h2>Bước 1: Chọn tài liệu phù hợp</h2>
-<p>Chọn đoạn hội thoại 30 giây – 1 phút, có transcript, trình độ thấp hơn trình độ hiện tại của bạn một chút. Các đoạn hội thoại trong bài học Nihongo+ đều có phụ đề tiếng Nhật và tiếng Việt, rất phù hợp để bắt đầu.</p>
+<p>Chọn đoạn hội thoại 30 giây – 1 phút, có transcript, trình độ thấp hơn trình độ hiện tại của bạn một chút. Các đoạn hội thoại trong bài học website của cô Thoa đều có phụ đề tiếng Nhật và tiếng Việt, rất phù hợp để bắt đầu.</p>
 <h2>Bước 2: Nghe và hiểu nội dung</h2>
 <p>Nghe 2–3 lần, đọc transcript để hiểu nghĩa từng câu. Shadowing khi chưa hiểu nghĩa sẽ chỉ là nhại âm thanh.</p>
 <h2>Bước 3: Đọc theo transcript (overlapping)</h2>
@@ -463,13 +463,13 @@ ${ex(`${r("今日", "きょう")}はいい${r("天気", "てんき")}ですね�
     category: "meo",
     title: "Hướng dẫn bắt đầu học tiếng Nhật",
     excerpt: "Bạn chưa biết gì về tiếng Nhật? Đây là những bước đầu tiên giúp bạn khởi động đúng cách và không bị choáng ngợp.",
-    author: "sato",
+    author: "xuan-thoa",
     cover: "kana",
     daysAgo: 120,
     views: 34520,
     guide: true,
     content: `
-<p>こんにちは！Chào mừng bạn đến với hành trình học tiếng Nhật. Mình là Sato, giáo viên bản ngữ tại Nihongo+. Trong bài viết này, mình sẽ giúp bạn hiểu tiếng Nhật được cấu tạo thế nào và nên bắt đầu từ đâu.</p>
+<p>こんにちは！Chào mừng bạn đến với hành trình học tiếng Nhật. Cô là Xuân Thoa, người trực tiếp biên soạn và giảng dạy các khóa học trên website này. Trong bài viết này, mình sẽ giúp bạn hiểu tiếng Nhật được cấu tạo thế nào và nên bắt đầu từ đâu.</p>
 <h2>Tiếng Nhật có ba bộ chữ</h2>
 <ul>
 <li><strong>Hiragana (ひらがな)</strong>: chữ mềm, dùng cho từ thuần Nhật và ngữ pháp.</li>
@@ -494,7 +494,7 @@ ${ex(`${r("私", "わたし")}はりんごを${r("食", "た")}べます。`, "T
     category: "meo",
     title: "Nên học Hiragana, Katakana hay Kanji trước?",
     excerpt: "Thứ tự học ba bộ chữ hợp lý nhất cho người mới và lý do vì sao bạn không nên học Kanji quá sớm.",
-    author: "linh",
+    author: "xuan-thoa",
     cover: "kana",
     daysAgo: 118,
     views: 21340,
@@ -516,7 +516,7 @@ ${ex(`${r("今日", "きょう")}から${r("一緒", "いっしょ")}に${r("頑
     category: "meo",
     title: "Lộ trình học phù hợp với mục tiêu của bạn",
     excerpt: "Học để thi JLPT, đi du học, làm việc hay chỉ để xem anime? Mỗi mục tiêu cần một lộ trình khác nhau.",
-    author: "nakamura",
+    author: "xuan-thoa",
     cover: "fuji",
     daysAgo: 116,
     views: 18760,
@@ -537,8 +537,8 @@ ${ex(`${r("好", "す")}きこそ${r("物", "もの")}の${r("上手", "じょ�
     slug: "nhung-sai-lam-thuong-gap-khi-hoc-tieng-nhat",
     category: "meo",
     title: "Những sai lầm thường gặp khi học tiếng Nhật",
-    excerpt: "7 sai lầm khiến nhiều người học mãi không tiến bộ – và cách khắc phục từ kinh nghiệm của giáo viên Nihongo+.",
-    author: "thao",
+    excerpt: "7 sai lầm khiến nhiều người học mãi không tiến bộ – và cách khắc phục từ kinh nghiệm của cô Xuân Thoa.",
+    author: "xuan-thoa",
     cover: "tips",
     daysAgo: 114,
     views: 16290,
@@ -561,7 +561,7 @@ ${ex(`${r("失敗", "しっぱい")}は${r("成功", "せいこう")}のもと�
     category: "meo",
     title: "Câu hỏi thường gặp (FAQ)",
     excerpt: "Giải đáp những thắc mắc phổ biến nhất của người mới học tiếng Nhật: mất bao lâu, học ở đâu, có cần giáo viên không…",
-    author: "mai",
+    author: "xuan-thoa",
     cover: "grammar",
     daysAgo: 112,
     views: 14980,
@@ -574,7 +574,7 @@ ${ex(`${r("失敗", "しっぱい")}は${r("成功", "せいこう")}のもと�
 <h2>Tôi có cần học với giáo viên không?</h2>
 <p>Bạn có thể tự học phần lớn kiến thức qua video bài giảng. Tuy nhiên, giáo viên giúp sửa phát âm, chữa bài viết và giữ động lực – đặc biệt quan trọng khi luyện nói.</p>
 <h2>Học trên điện thoại có hiệu quả không?</h2>
-<p>Có! Nihongo+ được thiết kế để học mọi lúc mọi nơi, tiến độ đồng bộ giữa máy tính và điện thoại.</p>
+<p>Có! Website của cô Thoa được thiết kế để học mọi lúc mọi nơi, tiến độ đồng bộ giữa máy tính và điện thoại.</p>
 <h2>Bao giờ nên thi JLPT?</h2>
 <p>Khi điểm thi thử đạt trên 70% liên tục trong 3 lần. Đăng ký thi trước khoảng 3–4 tháng.</p>
 ${ex(`${r("分", "わ")}からないことがあったら、いつでも${r("聞", "き")}いてくださいね。`, "Nếu có gì không hiểu, cứ hỏi bất cứ lúc nào nhé.")}`,
@@ -586,7 +586,7 @@ ${ex(`${r("分", "わ")}からないことがあったら、いつでも${r("聞
     category: "ngu-phap",
     title: "Mẫu câu ～てしまう: lỡ làm, làm xong mất rồi",
     excerpt: "Hai sắc thái của ～てしまう và cách nói rút gọn ～ちゃう trong hội thoại hằng ngày.",
-    author: "linh",
+    author: "xuan-thoa",
     cover: "grammar",
     daysAgo: 1,
     views: 0,
@@ -602,7 +602,7 @@ ${ex(`${r("財布", "さいふ")}を${r("忘", "わす")}れてしまった。`,
     category: "van-hoa",
     title: "Lễ hội mùa hè Nhật Bản: Matsuri, pháo hoa và yukata",
     excerpt: "Khám phá không khí rộn ràng của các lễ hội mùa hè và những từ vựng thú vị đi kèm.",
-    author: "yamamoto",
+    author: "xuan-thoa",
     cover: "culture",
     daysAgo: 2,
     views: 0,
@@ -616,7 +616,7 @@ ${ex(`${r("財布", "さいふ")}を${r("忘", "わす")}れてしまった。`,
     category: "meo",
     title: "60 từ vựng N4 chủ đề công việc",
     excerpt: "Danh sách từ vựng N4 thường gặp về công việc, văn phòng kèm ví dụ minh hoạ.",
-    author: "thao",
+    author: "xuan-thoa",
     cover: "tips",
     daysAgo: 3,
     views: 0,
@@ -630,7 +630,7 @@ ${ex(`${r("明日", "あした")}は${r("大阪", "おおさか")}へ${r("出張
     category: "jlpt",
     title: "Checklist chuẩn bị cho kỳ thi JLPT tháng 12",
     excerpt: "Danh sách việc cần làm trong 4 tuần cuối trước kỳ thi JLPT tháng 12.",
-    author: "ha",
+    author: "xuan-thoa",
     cover: "jlpt",
     daysAgo: -5,
     views: 0,
@@ -649,7 +649,7 @@ ${ex(`${r("明日", "あした")}は${r("大阪", "おおさか")}へ${r("出張
     category: "kanji",
     title: "Bí quyết nhớ từ ngoại lai viết bằng Katakana",
     excerpt: "Quy tắc chuyển âm tiếng Anh sang Katakana giúp bạn đoán nghĩa từ ngoại lai nhanh chóng.",
-    author: "duc",
+    author: "xuan-thoa",
     cover: "kana",
     daysAgo: 0,
     views: 0,
@@ -670,18 +670,18 @@ export const SEED_RESOURCES = [
 
 /** Testimonial trang giáo viên (từ components/teachers/data.ts). */
 export const TEACHER_TESTIMONIALS = [
-  { teacher: "sato", authorName: "Nguyễn Minh Anh", authorRole: "Học viên khóa Giao tiếp N3", content: "Cô Sato dạy rất dễ hiểu, luôn kiên nhẫn và tạo không khí lớp học thoải mái. Nhờ cô mà mình tự tin giao tiếp hơn nhiều!" },
-  { teacher: "minh", authorName: "Trần Quang Huy", authorRole: "Học viên khóa Luyện thi JLPT", content: "Thầy Minh có phương pháp dạy logic, tài liệu rất chất lượng. Mình đã thi đỗ JLPT N1 sau 1 năm học cùng thầy!" },
-  { teacher: "mai", authorName: "Lê Thu Phương", authorRole: "Học viên khóa Giao tiếp N5", content: "Bài học của cô Mai luôn sinh động, nhiều ví dụ thực tế. Mình thích cách cô kết hợp văn hóa Nhật vào bài giảng." },
+  { teacher: "xuan-thoa", authorName: "Nguyễn Minh Anh", authorRole: "Học viên khóa Giao tiếp N3", content: "Cô Thoa dạy rất dễ hiểu, luôn kiên nhẫn và tạo không khí lớp học thoải mái. Nhờ cô mà mình tự tin giao tiếp hơn nhiều!" },
+  { teacher: "xuan-thoa", authorName: "Trần Quang Huy", authorRole: "Học viên khóa Luyện thi JLPT", content: "Cô Thoa có phương pháp dạy logic, tài liệu rất chất lượng. Mình đã thi đỗ JLPT N1 sau 1 năm học cùng cô!" },
+  { teacher: "xuan-thoa", authorName: "Lê Thu Phương", authorRole: "Học viên khóa Giao tiếp N5", content: "Bài học của cô Thoa luôn sinh động, nhiều ví dụ thực tế. Mình thích cách cô kết hợp văn hóa Nhật vào bài giảng." },
 ];
 
 /** Testimonial trang chủ (từ components/Social.tsx). */
 export const SITE_TESTIMONIALS = [
   { authorName: "Nguyễn Hoàng Anh", authorRole: "Sinh viên ĐH Ngoại thương", content: "Bài giảng dễ hiểu, lộ trình rõ ràng và rất phù hợp với người Việt. Mình đã đỗ JLPT N4 sau 6 tháng!" },
-  { authorName: "Trần Thu Phương", authorRole: "Nhân viên văn phòng", content: "Giáo viên nhiệt tình, bài tập đa dạng. Mình đặc biệt thích phần luyện nghe và flashcard, rất hiệu quả!" },
-  { authorName: "Lê Minh Đức", authorRole: "Kỹ sư IT, đang làm việc tại Nhật", content: "Nihongo+ không chỉ giúp mình học tiếng Nhật mà còn hiểu thêm về văn hóa Nhật Bản. Trải nghiệm rất tuyệt!" },
+  { authorName: "Trần Thu Phương", authorRole: "Nhân viên văn phòng", content: "Cô Thoa nhiệt tình, bài tập đa dạng. Mình đặc biệt thích phần luyện nghe và flashcard, rất hiệu quả!" },
+  { authorName: "Lê Minh Đức", authorRole: "Kỹ sư IT, đang làm việc tại Nhật", content: "Website của cô Thoa không chỉ giúp mình học tiếng Nhật mà còn hiểu thêm về văn hóa Nhật Bản. Trải nghiệm rất tuyệt!" },
   { authorName: "Phạm Gia Hân", authorRole: "Học sinh lớp 12", content: "Học trên điện thoại mọi lúc mọi nơi, streak giúp mình duy trì thói quen mỗi ngày. Rất đáng tiền!" },
-  { authorName: "Đỗ Quang Huy", authorRole: "Biên dịch viên", content: "Lớp luyện thi N2 bám sát đề thật, thầy chữa bài rất kỹ. Mình đã đậu ngay lần thi đầu tiên." },
+  { authorName: "Đỗ Quang Huy", authorRole: "Biên dịch viên", content: "Lớp luyện thi N2 bám sát đề thật, cô chữa bài rất kỹ. Mình đã đậu ngay lần thi đầu tiên." },
 ];
 
 export const REVIEW_GOOD = [
@@ -693,7 +693,7 @@ export const REVIEW_GOOD = [
   "Flashcard và chuỗi ngày học giúp mình duy trì thói quen học mỗi ngày.",
   "Video bài giảng sinh động, có furigana đầy đủ nên người mới như mình không bị ngợp.",
   "Thầy cô phản hồi câu hỏi trong phần bình luận rất nhanh và nhiệt tình.",
-  "Tài liệu đi kèm đầy đủ, in ra ôn tập rất tiện. Cảm ơn đội ngũ Nihongo+!",
+  "Tài liệu đi kèm đầy đủ, in ra ôn tập rất tiện. Cảm ơn cô Thoa!",
   "Học xong khóa mình tự tin giao tiếp cơ bản với đồng nghiệp người Nhật.",
   "Nội dung được cập nhật theo đề thi mới, bài tập phong phú và có giải thích chi tiết.",
   "Cô dạy rất có tâm, lồng ghép văn hóa Nhật khiến buổi học không hề nhàm chán.",
@@ -733,7 +733,7 @@ export const COMMENT_SAMPLES = [
   "Có ai có mẹo nhớ mấy chữ Kanji trong bài không ạ?",
   "Video chất lượng tốt, mong có thêm bài tập luyện nói.",
   "Em làm bài tập được 9/10, sai câu số 4, mọi người giải thích giúp em với.",
-  "Cảm ơn Nihongo+, nhờ khóa này mình đã đỗ N4!",
+  "Cảm ơn cô Thoa, nhờ khóa này mình đã đỗ N4!",
   "Phát âm của cô chuẩn quá, mình đang shadowing theo bài này.",
   "Cho mình hỏi ～てもいいです và ～てもかまいません có khác nhau không?",
   "Ad ơi phần tài liệu PDF của bài này ở đâu vậy?",

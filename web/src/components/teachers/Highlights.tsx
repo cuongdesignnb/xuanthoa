@@ -146,9 +146,9 @@ export function TestimonialsAndAdvice() {
       <div>
         <Reveal className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <h2 className="text-xl font-extrabold tracking-tight">Học viên nói gì về giáo viên Nihongo+?</h2>
+            <h2 className="text-xl font-extrabold tracking-tight">Học viên nói gì về cô Thoa?</h2>
             <p className="mt-1 text-[12px] text-muted">
-              Những chia sẻ chân thật từ học viên đã và đang học cùng các thầy cô tại Nihongo+.
+              Những chia sẻ chân thật từ học viên đã và đang học cùng cô.
             </p>
           </div>
           <button onClick={() => setMore((m) => !m)} className="group flex items-center gap-1 text-xs font-semibold text-brand-500">
@@ -186,9 +186,9 @@ export function TestimonialsAndAdvice() {
         className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-brand-50 via-[#fff3f2] to-brand-100/70 p-5 ring-1 ring-brand-100"
       >
         <div className="relative z-10 max-w-[230px]">
-          <h2 className="text-xl font-extrabold leading-tight text-brand-500">Bạn chưa biết chọn giáo viên nào?</h2>
+          <h2 className="text-xl font-extrabold leading-tight text-brand-500">Chưa biết học khóa nào?</h2>
           <p className="mt-2 text-[11.5px] leading-relaxed text-ink/70">
-            Đội ngũ tư vấn của Nihongo+ sẽ giúp bạn tìm giáo viên phù hợp nhất với mục tiêu và trình độ hiện tại.
+            Để lại thông tin, cô Thoa sẽ tư vấn lộ trình phù hợp nhất với mục tiêu và trình độ hiện tại của bạn.
           </p>
           <motion.button
             onClick={() => setAdvice(true)}

@@ -4,8 +4,8 @@ import { PageShell } from "@/components/site";
 import LessonPage from "@/components/lesson/LessonPage";
 
 export const metadata: Metadata = {
-  title: "Bài học | Nihongo+",
-  description: "Video bài giảng, từ vựng, ngữ pháp, ghi chú và thảo luận cùng giáo viên Nihongo+.",
+  title: "Bài học | Tiếng Nhật Xuân Thoa",
+  description: "Video bài giảng, từ vựng, ngữ pháp, ghi chú và thảo luận cùng cô Xuân Thoa.",
 };
 
 async function Inner({ params }: { params: Promise<{ slug: string }> }) {

@@ -251,7 +251,7 @@ export default function Checkout() {
                       ))}
                     </div>
                     <p className="mt-3 flex items-center gap-1.5 text-[11px] text-muted">
-                      <ShieldCheck className="size-3.5 text-emerald-500" /> Giao dịch được mã hoá SSL 256-bit. Nihongo+ không lưu thông tin thẻ của bạn.
+                      <ShieldCheck className="size-3.5 text-emerald-500" /> Giao dịch được mã hoá SSL 256-bit. Website không lưu thông tin thẻ của bạn.
                     </p>
                   </Card>
 
@@ -593,7 +593,7 @@ function Gateway({
               <p className="text-sm text-muted">{payment.note}</p>
               <div className="relative aspect-[1.6] w-full max-w-sm overflow-hidden rounded-2xl bg-gradient-to-br from-brand-500 via-brand-600 to-ink p-5 text-white shadow-xl">
                 <div className="flex justify-between">
-                  <span className="text-sm font-bold">Nihongo+ Pay</span>
+                  <span className="text-sm font-bold">Thanh toán an toàn</span>
                   <CreditCard className="size-6 opacity-80" />
                 </div>
                 <p className="mt-8 font-mono text-lg tracking-[.2em]">•••• •••• •••• ••••</p>

@@ -178,7 +178,7 @@ function Editor({ post, meta }: { post: Post | null; meta: PostMeta }) {
     }
   };
 
-  const seoTitle = `${v.title || "Tiêu đề bài viết"} | Blog Nihongo+`;
+  const seoTitle = `${v.title || "Tiêu đề bài viết"} | Blog cô Xuân Thoa`;
   const seoDesc = v.excerpt || textLen(v.content).slice(0, 160) || "Mô tả ngắn sẽ hiển thị trên Google và khi chia sẻ mạng xã hội.";
 
   return (

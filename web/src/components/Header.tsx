@@ -30,7 +30,7 @@ const NAV = [
   { label: "Lộ trình", href: "/khoa-hoc#lo-trinh", icon: Map },
   { label: "Bài tập", href: "/bai-tap", icon: NotebookPen },
   { label: "Chủ đề", href: "/bai-tap#chu-de", icon: Tags },
-  { label: "Giáo viên", href: "/giao-vien", icon: Users },
+  { label: "Về cô Thoa", href: "/gioi-thieu", icon: Users },
   { label: "Blog", href: "/blog", icon: Newspaper },
 ];
 

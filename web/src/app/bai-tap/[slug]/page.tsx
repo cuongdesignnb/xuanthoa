@@ -4,7 +4,7 @@ import { PageShell } from "@/components/site";
 import QuizPlayer from "@/components/exercises/QuizPlayer";
 
 export const metadata: Metadata = {
-  title: "Làm bài tập | Nihongo+",
+  title: "Làm bài tập | Tiếng Nhật Xuân Thoa",
   description: "Làm bài trắc nghiệm và tự luận tiếng Nhật có furigana, gợi ý ngữ pháp, giải thích chi tiết và chấm điểm ngay lập tức.",
 };
 

@@ -64,7 +64,7 @@ export default function AdminLogin() {
         >
           <Logo />
           <h1 className="mt-6 text-2xl font-extrabold">Đăng nhập quản trị</h1>
-          <p className="mt-1 text-sm text-muted">Hệ quản trị nội bộ Nihongo+</p>
+          <p className="mt-1 text-sm text-muted">Hệ quản trị nội bộ Xuân Thoa</p>
           <div className="mt-6 space-y-4">
             <Field label="Email">
               <Input type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="admin@nihongo.vn" leftIcon={<Mail className="size-4" />} />

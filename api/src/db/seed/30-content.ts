@@ -90,10 +90,10 @@ export default async function seedContent(ctx: SeedCtx) {
     fileUrls[r.file] = await putPublic(
       `resources/${r.file}`,
       tinyPdf(r.title, [
-        "Nihongo+ - Tai lieu hoc tieng Nhat mien phi",
+        "Tieng Nhat Xuan Thoa - Tai lieu hoc tieng Nhat mien phi",
         "Ban mau dung thu. Tai ban day du trong khoa hoc tren nihongo.vn",
         "",
-        "Chuc ban hoc tot!  - Doi ngu giao vien Nihongo+",
+        "Chuc ban hoc tot!  - Co Xuan Thoa",
       ]),
       "application/pdf",
     );
@@ -154,8 +154,8 @@ export default async function seedContent(ctx: SeedCtx) {
     if (!course && !teacher) break;
     reviewRows.push({
       userId: s?.id ?? null,
-      authorName: s?.name ?? "Học viên Nihongo+",
-      authorRole: course ? `Học viên khóa ${course.title}` : s?.level ? `Học viên trình độ ${s.level}` : "Học viên Nihongo+",
+      authorName: s?.name ?? "Học viên của cô Thoa",
+      authorRole: course ? `Học viên khóa ${course.title}` : s?.level ? `Học viên trình độ ${s.level}` : "Học viên của cô Thoa",
       courseId: course?.id ?? null,
       teacherId: teacher,
       rating,

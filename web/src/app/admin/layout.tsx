@@ -4,7 +4,7 @@ import { AdminProviders } from "@/components/admin/Providers";
 export const instant = false;
 
 export const metadata: Metadata = {
-  title: { default: "Quản trị | Nihongo+", template: "%s | Quản trị Nihongo+" },
+  title: { default: "Quản trị | Tiếng Nhật Xuân Thoa", template: "%s | Quản trị Xuân Thoa" },
   robots: { index: false, follow: false },
 };
 

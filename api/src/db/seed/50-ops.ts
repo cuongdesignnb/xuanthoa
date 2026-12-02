@@ -27,7 +27,7 @@ const TICKETS: { subject: string; message: string; category: string; staffReply:
   { subject: "Chứng chỉ hoàn thành khóa học", message: "Em đã học xong 100% khóa N5 nhưng chưa thấy chứng chỉ.", category: "course", staffReply: "Chứng chỉ được cấp sau khi bạn hoàn thành bài kiểm tra cuối khóa với điểm từ 70%." },
   { subject: "Không lưu được từ vựng", message: "Bấm ngôi sao lưu từ vựng nhưng tải lại trang thì mất.", category: "technical", staffReply: "Lỗi đã được khắc phục ở bản cập nhật tối qua. Bạn thử lại giúp mình nhé." },
   { subject: "Học nhóm với bạn bè", message: "Có gói học nhóm cho 3 người không ạ?", category: "general", staffReply: "Hiện bên mình có ưu đãi giảm 15% khi đăng ký nhóm từ 3 người, bạn liên hệ hotline để được hỗ trợ." },
-  { subject: "Lịch thi JLPT tháng 12", message: "Cho em hỏi hạn đăng ký thi JLPT tháng 12 tại Hà Nội là khi nào?", category: "general", staffReply: "Hạn đăng ký thường vào cuối tháng 8. Bạn theo dõi blog Nihongo+ để cập nhật thông tin mới nhất nhé." },
+  { subject: "Lịch thi JLPT tháng 12", message: "Cho em hỏi hạn đăng ký thi JLPT tháng 12 tại Hà Nội là khi nào?", category: "general", staffReply: "Hạn đăng ký thường vào cuối tháng 8. Bạn theo dõi blog website của cô Thoa để cập nhật thông tin mới nhất nhé." },
 ];
 
 const OPEN_TICKETS = [
@@ -46,8 +46,8 @@ const NOTIFS = [
   { title: "Đề thi thử N4 tháng này đã sẵn sàng", body: "<p>Đề thi thử <strong>JLPT N4</strong> mới nhất đã có trên hệ thống. Làm bài và xem phân tích điểm chi tiết ngay!</p>", audience: "level" as const, level: "N4" as const, link: "/bai-tap", ago: 3 },
   { title: "Lịch họp giáo viên tháng 11", body: "<p>Mời các thầy cô tham dự buổi họp chuyên môn lúc <strong>9:00 thứ Hai</strong> tuần tới qua Google Meet.</p>", audience: "teachers" as const, ago: 1 },
   { title: "Mẹo ghi nhớ từ vựng hiệu quả", body: "<p>Áp dụng phương pháp <strong>lặp lại ngắt quãng</strong> giúp bạn nhớ từ vựng lâu hơn tới 3 lần. Đọc bài viết mới trên blog nhé!</p>", audience: "students" as const, link: "/blog", ago: 12 },
-  { title: "Ưu đãi Premium cuối tháng", body: "<p>Nâng cấp <strong>Nihongo+ Premium</strong> 12 tháng chỉ còn 199.000đ/tháng đến hết ngày 31.</p>", audience: "students" as const, ago: 18 },
-  { title: "Ôn tập N3 cấp tốc", body: "<p>Chuỗi livestream ôn tập ngữ pháp N3 mỗi tối thứ Tư với thầy Minh.</p>", audience: "level" as const, level: "N3" as const, ago: 22 },
+  { title: "Ưu đãi Premium cuối tháng", body: "<p>Nâng cấp <strong>gói Premium</strong> 12 tháng chỉ còn 199.000đ/tháng đến hết ngày 31.</p>", audience: "students" as const, ago: 18 },
+  { title: "Ôn tập N3 cấp tốc", body: "<p>Chuỗi livestream ôn tập ngữ pháp N3 mỗi tối thứ Tư với cô Thoa.</p>", audience: "level" as const, level: "N3" as const, ago: 22 },
 ];
 
 const SCHEDULED = [
@@ -95,13 +95,13 @@ export default async function seedOps(ctx: SeedCtx) {
         .insert(S.notifications)
         .values([
           { title: "Chúc mừng chuỗi 10 ngày học!", body: "<p>Bạn vừa đạt <strong>chuỗi 10 ngày học liên tiếp</strong> 🔥. Tiếp tục giữ lửa nhé!</p>", audience: "user", userId: minh.id, sentAt: ago(2), createdAt: ago(2), createdById: admin.id },
-          { title: "Ticket hỗ trợ đã được phản hồi", body: "<p>Yêu cầu hỗ trợ của bạn đã có phản hồi mới từ đội ngũ Nihongo+.</p>", audience: "user", userId: minh.id, link: "/tai-khoan?tab=tickets", sentAt: ago(0), createdAt: ago(0), createdById: support.id },
+          { title: "Ticket hỗ trợ đã được phản hồi", body: "<p>Yêu cầu hỗ trợ của bạn đã có phản hồi mới từ cô Xuân Thoa.</p>", audience: "user", userId: minh.id, link: "/tai-khoan?tab=tickets", sentAt: ago(0), createdAt: ago(0), createdById: support.id },
         ])
         .returning()),
     );
   await db.insert(S.notifications).values([
     ...SCHEDULED.map((n) => ({ title: n.title, body: n.body, audience: n.audience, channels: ["in_app", "email", "push"], scheduledAt: dayOffset(n.inDays, 9, 0), createdById: admin.id })),
-    { title: "Khảo sát mức độ hài lòng Q4", body: "<p>Mời bạn dành 2 phút góp ý để Nihongo+ phục vụ tốt hơn.</p>", audience: "students" as const, createdById: support.id },
+    { title: "Khảo sát mức độ hài lòng Q4", body: "<p>Mời bạn dành 2 phút góp ý để website của cô Thoa phục vụ tốt hơn.</p>", audience: "students" as const, createdById: support.id },
   ]);
 
   // Lượt đọc: khoảng 30–70% học viên đã đọc mỗi thông báo gửi chung.

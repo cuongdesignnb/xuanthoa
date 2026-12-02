@@ -19,8 +19,7 @@ import {
 } from "lucide-react";
 import { Reveal, SectionHeading, avatar } from "./ui";
 import { useApi } from "@/lib/hooks";
-import { useHomeData } from "./home-data";
-import { teacherAvatar } from "./teachers/types";
+import { InstructorHomeCard } from "./Instructor";
 
 const FEATURES = [
   { t: "Theo dõi tiến độ", d: "Lộ trình cá nhân hóa, hiển thị tiến độ học tập rõ ràng.", icon: BarChart3 },
@@ -36,7 +35,6 @@ type HomeSample = { sample: { quizSlug: string; prompt: string; scene: string | 
 export default function Experience() {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
-  const { data: home } = useHomeData();
 
   useEffect(() => {
     if (paused) return;
@@ -97,55 +95,7 @@ export default function Experience() {
           </div>
         </div>
 
-        <div id="giao-vien" className="scroll-mt-24">
-          <SectionHeading
-            title="Đội ngũ giáo viên"
-            subtitle="Giáo viên giàu kinh nghiệm, tận tâm đồng hành cùng bạn."
-            href="/giao-vien"
-          />
-          <div className="no-scrollbar -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:px-0">
-            {!home &&
-              [0, 1, 2].map((i) => (
-                <div key={i} className="aspect-[4/5.4] w-[62%] shrink-0 animate-pulse rounded-2xl bg-ink/[.05] sm:w-auto" />
-              ))}
-            {home?.teachers.map((t, i) => (
-              <Reveal key={t.id} delay={i * 0.1} className="w-[62%] shrink-0 snap-start sm:w-auto">
-                <motion.a
-                  href="/giao-vien"
-                  whileHover={{ y: -6 }}
-                  className="group block h-full overflow-hidden rounded-2xl border border-ink/5 bg-white shadow-sm transition-shadow hover:shadow-xl hover:shadow-ink/5"
-                >
-                  <div className="relative aspect-[4/3.4] overflow-hidden" style={{ background: `#${t.avatarBg ?? "ffe3e3"}` }}>
-                    <svg viewBox="0 0 100 60" className="absolute inset-x-0 bottom-0 w-full opacity-40" aria-hidden>
-                      <path d="M0 60 L30 25 L40 33 L55 15 L100 60 Z" fill="#fff" />
-                    </svg>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={teacherAvatar(t)}
-                      alt={t.name}
-                      className={`absolute left-1/2 -translate-x-1/2 transition-transform duration-500 group-hover:scale-105 ${t.avatarUrl ? "inset-y-0 h-full object-cover" : "bottom-0 h-[95%]"}`}
-                    />
-                  </div>
-                  <div className="p-3">
-                    <h3 className="flex items-center gap-1.5 text-sm font-bold">
-                      {t.name}
-                      {t.native && <span className="inline-block size-2.5 rounded-full bg-brand-500 ring-2 ring-brand-100" title="Nhật Bản" />}
-                    </h3>
-                    {t.levelRange && (
-                      <span className="mt-1 inline-block rounded bg-brand-50 px-1.5 py-0.5 text-[10px] font-semibold text-brand-500">
-                        {t.levelRange}
-                      </span>
-                    )}
-                    <p className="mt-2 text-[11px] font-medium text-ink/80">
-                      {t.native ? "Giáo viên người Nhật" : `${t.yearsExp}+ năm kinh nghiệm`}
-                    </p>
-                    <p className="mt-1 line-clamp-3 text-[11px] leading-relaxed text-muted">{t.bio}</p>
-                  </div>
-                </motion.a>
-              </Reveal>
-            ))}
-          </div>
-        </div>
+        <InstructorHomeCard />
       </div>
     </section>
   );
@@ -172,7 +122,7 @@ function Dashboard({ active }: { active: number }) {
     <div className="flex overflow-hidden rounded-2xl border border-ink/5 bg-white text-[11px] shadow-xl shadow-ink/5">
       <aside className="hidden w-28 shrink-0 border-r xl:block border-ink/5 bg-ink/[0.015] p-3">
         <p className="mb-3 font-extrabold">
-          Nihongo<span className="text-brand-500">+</span>
+          Xuân <span className="text-brand-500">Thoa</span>
         </p>
         {[
           [Home, "Trang chủ"],

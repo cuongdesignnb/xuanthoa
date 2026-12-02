@@ -4,8 +4,8 @@ import { PageShell } from "@/components/site";
 import AccountPage from "@/components/account/AccountPage";
 
 export const metadata: Metadata = {
-  title: "Tài khoản của tôi | Nihongo+",
-  description: "Quản lý hồ sơ, mật khẩu, yêu cầu hỗ trợ và thông báo của bạn trên Nihongo+.",
+  title: "Tài khoản của tôi | Tiếng Nhật Xuân Thoa",
+  description: "Quản lý hồ sơ, mật khẩu, yêu cầu hỗ trợ và thông báo của bạn.",
 };
 
 export default function Page() {

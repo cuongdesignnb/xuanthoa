@@ -75,7 +75,7 @@ export function SectionHeading({
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
-    <Link href="/" className="flex items-center gap-2.5" aria-label="Nihongo+ trang chủ">
+    <Link href="/" className="flex items-center gap-2.5" aria-label="Tiếng Nhật Xuân Thoa — trang chủ">
       <svg viewBox="0 0 56 32" className="h-8 w-14" aria-hidden>
         <circle cx="34" cy="11" r="9" fill="#e5383b" />
         <path d="M2 30 L20 10 L26 16 L30 12 L54 30 Z" fill={light ? "#fff" : "#1d1d2b"} />
@@ -83,10 +83,10 @@ export function Logo({ light = false }: { light?: boolean }) {
       </svg>
       <span className="leading-tight">
         <span className={`block text-xl font-extrabold ${light ? "text-white" : "text-ink"}`}>
-          Nihongo<span className="text-brand-500">+</span>
+          Xuân <span className="text-brand-500">Thoa</span>
         </span>
         <span className={`block text-[10px] ${light ? "text-white/70" : "text-muted"}`}>
-          Học tiếng Nhật, mở rộng tương lai
+          Học tiếng Nhật cùng cô Thoa
         </span>
       </span>
     </Link>

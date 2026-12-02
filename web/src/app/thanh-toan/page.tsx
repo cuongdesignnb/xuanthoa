@@ -4,8 +4,8 @@ import { PageShell } from "@/components/site";
 import Checkout from "@/components/checkout/Checkout";
 
 export const metadata: Metadata = {
-  title: "Thanh toán | Nihongo+",
-  description: "Thanh toán gói học hoặc khóa học Nihongo+ qua VNPAY, MoMo, chuyển khoản hoặc thẻ.",
+  title: "Thanh toán | Tiếng Nhật Xuân Thoa",
+  description: "Thanh toán gói học hoặc khóa học qua VNPAY, MoMo, chuyển khoản hoặc thẻ.",
 };
 
 export default function CheckoutPage() {

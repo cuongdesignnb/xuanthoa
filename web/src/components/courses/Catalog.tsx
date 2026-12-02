@@ -348,7 +348,7 @@ function CatalogBanner() {
             className="absolute -bottom-10 left-36 h-64 w-56"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={avatar("Yuki", "ffd6dc")} alt="Học viên Nihongo+" className="size-full rounded-t-[45%] object-cover" />
+            <img src={avatar("Yuki", "ffd6dc")} alt="Học viên của cô Thoa" className="size-full rounded-t-[45%] object-cover" />
             <span className="absolute bottom-12 left-1/2 -translate-x-1/2 rounded bg-white/95 px-3 py-1.5 font-jp text-xs font-bold tracking-widest shadow">
               日本語
             </span>
@@ -371,7 +371,7 @@ function CatalogBanner() {
         transition={{ duration: 0.6, delay: 0.1 }}
         className="mt-3 max-w-xl text-sm text-muted sm:text-[15px]"
       >
-        Lộ trình bài bản, giảng dạy bởi giáo viên giàu kinh nghiệm, giúp bạn chinh phục tiếng Nhật dễ dàng và hiệu quả hơn mỗi ngày.
+        Lộ trình bài bản, do cô Xuân Thoa trực tiếp giảng dạy, giúp bạn chinh phục tiếng Nhật dễ dàng và hiệu quả hơn mỗi ngày.
       </motion.p>
     </PageBanner>
   );
@@ -567,7 +567,7 @@ function CourseCard({ course: c, view }: { course: CourseSummary; view: "grid" |
         <p className="mt-2 flex items-center gap-2 text-[11px] font-medium">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={tAvatar} alt="" className="size-6 rounded-full" />
-          {t?.name ?? "Nihongo+"}
+          {t?.name ?? "Cô Xuân Thoa"}
           {c.coverStyle?.live && <span className="size-1.5 animate-pulse rounded-full bg-brand-500" title="Đang trực tuyến" />}
         </p>
         <div className="mt-2">
@@ -626,7 +626,7 @@ function Roadmap() {
                   <Sparkles className="size-5 fill-amber-300 text-amber-400" />
                 </motion.span>
               </h2>
-              <p className="text-xs text-muted">Chưa biết bắt đầu từ đâu? Hãy để Nihongo+ gợi ý lộ trình học phù hợp với mục tiêu của bạn!</p>
+              <p className="text-xs text-muted">Chưa biết bắt đầu từ đâu? Hãy để cô Thoa gợi ý lộ trình học phù hợp với mục tiêu của bạn!</p>
             </div>
           </div>
           <Link
@@ -689,7 +689,7 @@ const APPLE =
 export function StoreBadges() {
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <span className="text-[11px] text-muted">Tải ứng dụng Nihongo+</span>
+      <span className="text-[11px] text-muted">Học mọi lúc trên điện thoại</span>
       <a href="#" className="flex items-center gap-1.5 rounded-lg border border-ink/15 bg-white px-2.5 py-1.5 text-[11px] font-semibold transition hover:border-ink/40">
         <svg viewBox="0 0 24 24" className="size-4" fill="currentColor" aria-hidden>
           <path d={APPLE} />
@@ -723,7 +723,7 @@ function Newsletter() {
       <div className="relative mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 sm:px-6 md:pl-[36%] lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="text-base font-bold">Nhận những kiến thức hữu ích về tiếng Nhật mỗi tuần</p>
-          <p className="text-xs text-muted">Đăng ký để nhận bài học, mẹo học tập và ưu đãi khóa học mới nhất từ Nihongo+</p>
+          <p className="text-xs text-muted">Đăng ký để nhận bài học, mẹo học tập và ưu đãi khóa học mới nhất từ cô Xuân Thoa</p>
         </div>
         <form
           onSubmit={(e) => {

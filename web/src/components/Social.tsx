@@ -26,7 +26,7 @@ export default function Social() {
       <div>
         <div className="flex items-end justify-between gap-4">
           <SectionHeading
-            title="Học viên nói gì về Nihongo+?"
+            title="Học viên nói gì về khóa học của cô Thoa?"
             subtitle="Hàng chục nghìn học viên đã tin tưởng và đạt được mục tiêu cùng chúng tôi."
           />
           <div className="mb-5 flex gap-2">

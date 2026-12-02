@@ -28,7 +28,7 @@ const MENU = [
   { label: "Cài đặt", icon: Settings, href: "/tai-khoan" },
 ];
 
-const PERKS = ["Truy cập toàn bộ khóa học", "Bài tập nâng cao & đề thi thử", "Học cùng giáo viên Nhật Bản"];
+const PERKS = ["Truy cập toàn bộ khóa học", "Bài tập nâng cao & đề thi thử", "Hỏi đáp trực tiếp với cô Thoa"];
 
 const ROLE: Record<string, string> = { student: "Học viên", teacher: "Giáo viên", staff: "Nhân sự", admin: "Quản trị viên" };
 
@@ -120,7 +120,7 @@ export default function Sidebar({ user }: { user: DashboardData["user"] }) {
           <p className="text-sm font-bold leading-snug text-brand-600">
             Nâng cấp lên
             <br />
-            Nihongo+ Premium
+            Gói Premium
           </p>
         </div>
         <ul className="mt-3 space-y-2 text-xs text-ink/75">

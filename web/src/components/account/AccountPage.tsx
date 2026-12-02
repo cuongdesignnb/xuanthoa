@@ -124,7 +124,7 @@ function MyNotifications() {
           ))}
         </div>
       ) : !data.items.length ? (
-        <EmptyState icon="🔔" title="Chưa có thông báo" description="Thông báo mới từ Nihongo+ sẽ hiển thị tại đây." />
+        <EmptyState icon="🔔" title="Chưa có thông báo" description="Thông báo mới từ cô Thoa sẽ hiển thị tại đây." />
       ) : (
         <ul className="divide-y divide-ink/5">
           {data.items.map((n) => (
@@ -297,7 +297,7 @@ function TicketThread({ id, onBack }: { id: string; onBack: () => void }) {
         {msgs.map((m, i) => (
           <div key={i} className={cx("flex", m.staff ? "justify-start" : "justify-end")}>
             <div className={cx("max-w-[85%] rounded-2xl px-4 py-2.5 text-sm", m.staff ? "rounded-tl-sm bg-ink/[.04]" : "rounded-tr-sm bg-brand-500 text-white")}>
-              <p className={cx("mb-0.5 text-[11px] font-semibold", m.staff ? "text-brand-500" : "text-white/80")}>{m.staff ? `${m.byName} · Nihongo+` : "Bạn"}</p>
+              <p className={cx("mb-0.5 text-[11px] font-semibold", m.staff ? "text-brand-500" : "text-white/80")}>{m.staff ? `${m.byName} · Tiếng Nhật Xuân Thoa` : "Bạn"}</p>
               <p className="whitespace-pre-line">{m.content}</p>
               <p className={cx("mt-1 text-right text-[10px]", m.staff ? "text-muted" : "text-white/70")}>{timeAgo(m.at)}</p>
             </div>

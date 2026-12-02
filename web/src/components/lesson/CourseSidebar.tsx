@@ -225,7 +225,7 @@ export function CourseCard({ data, bookmarked, onBookmark }: { data: LessonData;
   const share = async () => {
     const url = window.location.href;
     try {
-      if (navigator.share) await navigator.share({ title: `Bài ${data.lesson.number}: ${data.lesson.title} | Nihongo+`, url });
+      if (navigator.share) await navigator.share({ title: `Bài ${data.lesson.number}: ${data.lesson.title} | Tiếng Nhật Xuân Thoa`, url });
       else await navigator.clipboard.writeText(url);
       setShared(true);
       setTimeout(() => setShared(false), 1800);

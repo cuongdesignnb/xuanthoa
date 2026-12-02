@@ -240,7 +240,7 @@ export function Breadcrumb({ items }: { items: { label: string; href?: string }[
 /* ------------------------------------------------------------------ */
 
 export function CtaStrip({
-  title = "Sẵn sàng chinh phục tiếng Nhật cùng Nihongo+?",
+  title = "Sẵn sàng chinh phục tiếng Nhật cùng cô Xuân Thoa?",
   text = "Hãy bắt đầu hành trình học tập hiệu quả, bài bản và đầy cảm hứng ngay hôm nay!",
 }: {
   title?: string;
@@ -296,7 +296,7 @@ export function CtaStrip({
   );
 }
 
-const FOOT_LINKS = ["Về chúng tôi", "Điều khoản sử dụng", "Chính sách bảo mật", "Liên hệ", "Blog", "Câu hỏi thường gặp"];
+const FOOT_LINKS = ["Giới thiệu", "Điều khoản sử dụng", "Chính sách bảo mật", "Liên hệ", "Blog", "Câu hỏi thường gặp"];
 
 export const SOCIAL = [
   { n: "Facebook", p: "M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z" },
@@ -324,7 +324,7 @@ export function SiteFooter() {
         <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs text-muted">
           {FOOT_LINKS.map((l) => (
             <li key={l}>
-              <Link href={l === "Blog" ? "/blog" : "#"} className="transition hover:text-brand-500">
+              <Link href={l === "Blog" ? "/blog" : l === "Giới thiệu" ? "/gioi-thieu" : "#"} className="transition hover:text-brand-500">
                 {l}
               </Link>
             </li>
@@ -342,7 +342,7 @@ export function SiteFooter() {
             Tiếng Việt <ChevronDown className="size-3" />
           </button>
         </div>
-        <p className="text-[11px] text-muted">© 2026 Nihongo+. Tất cả quyền được bảo lưu.</p>
+        <p className="text-[11px] text-muted">© 2026 Xuân Thoa. Tất cả quyền được bảo lưu.</p>
       </div>
     </footer>
   );

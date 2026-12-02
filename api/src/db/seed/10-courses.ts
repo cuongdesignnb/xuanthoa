@@ -37,7 +37,7 @@ const ascii = (s: string) =>
     .replace(/[()\\]/g, "");
 
 function makePdf(title: string, lines: string[]) {
-  const text = [title, "", ...lines, "", "Nihongo+ - nihongo.plus"].map(ascii);
+  const text = [title, "", ...lines, "", "Tieng Nhat Xuan Thoa"].map(ascii);
   const stream = ["BT", "/F1 20 Tf", "60 780 Td", `(${text[0]}) Tj`, "/F1 12 Tf", "0 -30 Td"]
     .concat(text.slice(1).flatMap((l) => [`(${l}) Tj`, "0 -18 Td"]))
     .concat(["ET"])
@@ -256,7 +256,7 @@ export default async function seedCourses(ctx: SeedCtx) {
       authorName: r.name,
       authorRole: r.role,
       courseId: n4Id,
-      teacherId: teacherIds.get("mai") ?? null,
+      teacherId: teacherIds.get("xuan-thoa") ?? null,
       rating: 5,
       content: r.content,
       status: "approved" as const,
@@ -350,8 +350,7 @@ export default async function seedCourses(ctx: SeedCtx) {
   if (views.length) await db.insert(schema.lessonProgress).values(views).onConflictDoNothing();
 
   /* ---------------- Bình luận Bài 12 ---------------- */
-  const sato = await ctx.ids.user("sato@nihongo.vn");
-  const mai = await ctx.ids.user("mai@nihongo.vn");
+  const thoa = await ctx.ids.user("thoa@nihongo.vn");
   const commenters = others.slice(5, 40);
   for (const [i, c] of TE_COMMENTS.entries()) {
     const [row] = await db
@@ -360,7 +359,7 @@ export default async function seedCourses(ctx: SeedCtx) {
       .returning({ id: schema.comments.id });
     if (c.reply)
       await db.insert(schema.comments).values({
-        userId: (i % 2 ? mai : sato) ?? commenters[0].id,
+        userId: thoa ?? commenters[0].id,
         lessonId: teId,
         parentId: row.id,
         content: c.reply.text,

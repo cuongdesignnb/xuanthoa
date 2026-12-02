@@ -4,8 +4,8 @@ import { PageShell } from "@/components/site";
 import PostDetail from "@/components/blog/PostDetail";
 
 export const metadata: Metadata = {
-  title: "Bài viết | Blog Nihongo+",
-  description: "Kiến thức, kinh nghiệm và mẹo học tiếng Nhật từ đội ngũ giáo viên Nihongo+.",
+  title: "Bài viết | Blog cô Xuân Thoa",
+  description: "Kiến thức, kinh nghiệm và mẹo học tiếng Nhật từ cô Xuân Thoa.",
 };
 
 async function Inner({ params }: { params: Promise<{ slug: string }> }) {

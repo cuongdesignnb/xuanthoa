@@ -83,7 +83,7 @@ export default function AdminDashboard() {
         }
       >
         <motion.h2 initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="text-2xl font-extrabold tracking-tight sm:text-[2rem]">
-          Tổng quan hệ thống <span className="text-brand-500">Nihongo+</span>
+          Tổng quan hệ thống <span className="text-brand-500">Xuân Thoa</span>
         </motion.h2>
         <p className="mt-1 text-lg font-medium">Theo dõi vận hành nền tảng học tiếng Nhật theo thời gian thực</p>
         <p className="mt-2 max-w-xl text-sm text-muted">

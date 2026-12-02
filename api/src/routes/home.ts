@@ -1,5 +1,5 @@
 import type { FastifyInstance } from "fastify";
-import { asc, eq, sql } from "drizzle-orm";
+import { asc, desc, eq, sql } from "drizzle-orm";
 import { db, schema } from "../db/index.js";
 import { publicReviews } from "./moderation.js";
 
@@ -51,10 +51,18 @@ export default async function homeRoutes(app: FastifyInstance) {
           yearsExp: teachers.yearsExp,
           bio: teachers.bio,
           rating: teachers.rating,
+          title: teachers.title,
+          quote: teachers.quote,
+          education: teachers.education,
+          highlights: teachers.highlights,
+          skills: teachers.skills,
+          reviewCount: teachers.reviewCount,
+          studentCount: teachers.studentCount,
         })
         .from(teachers)
         .where(eq(teachers.status, "published"))
-        .orderBy(asc(teachers.order))
+        // Site cá nhân: giảng viên chính = giáo viên "nổi bật" (hoặc đứng đầu thứ tự).
+        .orderBy(desc(teachers.featured), asc(teachers.order))
         .limit(3),
       publicReviews({ featured: true, teacher: "none", limit: 9 }),
       db
@@ -65,6 +73,6 @@ export default async function homeRoutes(app: FastifyInstance) {
         .limit(3),
     ]);
     const testimonials = site.length >= 3 ? site : await publicReviews({ featured: true, limit: 9 });
-    return { stats, teachers: teacherRows, testimonials, studentAvatars };
+    return { stats, instructor: teacherRows[0] ?? null, teachers: teacherRows, testimonials, studentAvatars };
   });
 }
