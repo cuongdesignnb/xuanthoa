@@ -25,11 +25,13 @@ export function InstructorPhoto({ t, className = "" }: { t: Instructor; classNam
   );
 }
 
-export const instructorStats = (t: Instructor) => [
-  { icon: CalendarClock, v: `${t.yearsExp}+ năm`, l: "kinh nghiệm giảng dạy" },
-  { icon: Users, v: `${num(t.studentCount)}+`, l: "học viên đã học" },
-  { icon: Star, v: `${t.rating.toLocaleString("vi-VN")}/5`, l: `${num(t.reviewCount)} đánh giá` },
-];
+/** Chỉ hiện số liệu đã có (nhập ở Quản trị › Hồ sơ giảng viên); số 0 thì ẩn. */
+export const instructorStats = (t: Instructor) =>
+  [
+    t.yearsExp > 0 && { icon: CalendarClock, v: `${t.yearsExp}+ năm`, l: "kinh nghiệm giảng dạy" },
+    t.studentCount > 0 && { icon: Users, v: `${num(t.studentCount)}+`, l: "học viên đã học" },
+    t.reviewCount > 0 && { icon: Star, v: `${t.rating.toLocaleString("vi-VN")}/5`, l: `${num(t.reviewCount)} đánh giá` },
+  ].filter((x): x is { icon: typeof Star; v: string; l: string } => !!x);
 
 /** Khối "Về cô Xuân Thoa" ở trang chủ (thay cho lưới đội ngũ giáo viên). */
 export function InstructorHomeCard() {
@@ -52,7 +54,7 @@ export function InstructorHomeCard() {
                 <span className="line-clamp-4">{t.quote || t.bio}</span>
               </blockquote>
             )}
-            <ul className="mt-3 grid grid-cols-3 gap-2 text-center">
+            <ul className="mt-3 grid auto-cols-fr grid-flow-col gap-2 text-center">
               {instructorStats(t).map((s) => (
                 <li key={s.l} className="rounded-xl bg-brand-50 px-1 py-2">
                   <p className="text-sm font-extrabold text-brand-500">{s.v}</p>
@@ -99,7 +101,7 @@ export function InstructorProfile() {
                 {t.quote}
               </blockquote>
             )}
-            <ul className="mt-6 grid max-w-xl grid-cols-3 gap-3">
+            <ul className="mt-6 grid max-w-xl auto-cols-fr grid-flow-col gap-3">
               {instructorStats(t).map((s) => (
                 <li key={s.l} className="rounded-2xl bg-white p-3 text-center shadow-sm ring-1 ring-ink/5">
                   <s.icon className="mx-auto size-5 text-brand-500" />

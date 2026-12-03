@@ -139,6 +139,7 @@ export default function Hero() {
             {...fadeUp(0.56)}
             className="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 text-sm text-ink/80 sm:flex sm:flex-wrap"
           >
+            {(!home || home.stats.students > 0) && (
             <li className="flex items-center gap-2">
               <span className="flex -space-x-2">
                 {(home?.studentAvatars ?? []).map((s) => (
@@ -148,10 +149,13 @@ export default function Hero() {
               </span>
               <b>{home ? `${num(home.stats.students)}+` : "…"}</b> học viên
             </li>
+            )}
+            {(!home || home.stats.ratingCount > 0) && (
             <li className="flex items-center gap-1.5">
               <Star className="size-4 fill-amber-400 text-amber-400" />
               <b>{home ? `${home.stats.avgRating.toLocaleString("vi-VN")}/5` : "…"}</b> đánh giá
             </li>
+            )}
             <li className="flex items-center gap-1.5">
               <Award className="size-4 text-brand-500" /> Cô trực tiếp giảng dạy
             </li>
