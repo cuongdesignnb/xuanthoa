@@ -123,15 +123,18 @@ export function StatCard({
 export function AdminHero({ children, script }: { children: React.ReactNode; script?: React.ReactNode }) {
   return (
     <div className="relative mb-5 overflow-hidden rounded-2xl bg-gradient-to-r from-[#fff5f5] via-[#fff0f0] to-[#ffe6e8]">
-      <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[58%] md:block">
+      <div className="pointer-events-none absolute inset-y-0 right-0 hidden transform-gpu [contain:paint] w-[58%] md:block">
         <Image
           src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1400&q=80"
           alt=""
           fill
           sizes="58vw"
-          className="object-cover object-[50%_88%] opacity-80 saturate-[.85] hue-rotate-[-10deg] [mask-image:linear-gradient(to_right,transparent,black_35%)]"
+          className="object-cover object-[50%_88%] opacity-80"
         />
-        <div className="absolute inset-0 bg-gradient-to-l from-brand-100/40 to-transparent mix-blend-multiply" />
+        <div className="absolute inset-0 bg-gradient-to-l from-brand-100/40 to-transparent" />
+        {/* Viền mờ bằng lớp gradient tĩnh (thay mask/filter — mask+filter làm trình duyệt vẽ lại ảnh mỗi khung hình, máy yếu bị đơ). */}
+        <div className="absolute inset-y-0 left-0 w-[40%] bg-gradient-to-r from-[#fff7f6] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-white to-transparent" />
         <Pagoda className="absolute bottom-0 right-[8%] h-[85%] max-h-48 drop-shadow-lg" />
       </div>
       <SakuraBranch className="pointer-events-none absolute -left-6 -top-4 w-40 opacity-80" />

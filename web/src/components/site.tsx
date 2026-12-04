@@ -149,16 +149,19 @@ export function PageBanner({
     <section
       className={`relative overflow-hidden bg-gradient-to-b from-brand-50 via-[#fff7f6] to-white pt-20 lg:pt-24 ${className}`}
     >
-      <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[55%] md:block">
+      <div className="pointer-events-none absolute inset-y-0 right-0 hidden transform-gpu [contain:paint] w-[55%] md:block">
         <Image
           src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1600&q=80"
           alt=""
           fill
           priority
           sizes="55vw"
-          className="object-cover object-[50%_88%] opacity-90 saturate-[.85] hue-rotate-[-10deg] [mask-composite:intersect] [mask-image:linear-gradient(to_right,transparent,black_30%),linear-gradient(to_bottom,black_80%,transparent)]"
+          className="object-cover object-[50%_88%] opacity-90"
         />
-        <div className="absolute inset-0 bg-gradient-to-l from-brand-100/50 via-brand-50/20 to-transparent mix-blend-multiply" />
+        <div className="absolute inset-0 bg-gradient-to-l from-brand-100/50 via-brand-50/20 to-transparent" />
+        {/* Viền mờ bằng lớp gradient tĩnh (thay mask/filter — mask+filter làm trình duyệt vẽ lại ảnh mỗi khung hình, máy yếu bị đơ). */}
+        <div className="absolute inset-y-0 left-0 w-[40%] bg-gradient-to-r from-[#fff7f6] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-white to-transparent" />
         <Pagoda className="absolute bottom-2 right-[30%] h-[62%] max-h-52 opacity-95 drop-shadow-lg" />
       </div>
       <Petals count={12} />

@@ -77,16 +77,19 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-b from-brand-50 via-[#fff8f7] to-white pt-24 lg:pt-28">
       {/* Fuji backdrop */}
-      <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[58%] md:block">
+      <div className="pointer-events-none absolute inset-y-0 right-0 hidden transform-gpu [contain:paint] w-[58%] md:block">
         <Image
           src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1600&q=80"
           alt=""
           fill
           priority
           sizes="60vw"
-          className="object-cover object-[50%_60%] opacity-60 [mask-image:linear-gradient(to_right,transparent,black_35%,black_80%,transparent),linear-gradient(to_bottom,black_60%,transparent)] [mask-composite:intersect] saturate-[.8] hue-rotate-[-12deg]"
+          className="object-cover object-[50%_60%] opacity-60"
         />
-        <div className="absolute inset-0 bg-gradient-to-l from-brand-100/70 via-brand-50/30 to-transparent mix-blend-multiply" />
+        <div className="absolute inset-0 bg-gradient-to-l from-brand-100/70 via-brand-50/30 to-transparent" />
+        {/* Viền mờ bằng lớp gradient tĩnh (thay mask/filter — mask+filter làm trình duyệt vẽ lại ảnh mỗi khung hình, máy yếu bị đơ). */}
+        <div className="absolute inset-y-0 left-0 w-[40%] bg-gradient-to-r from-[#fff7f6] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-white to-transparent" />
       </div>
       <Petals />
 
